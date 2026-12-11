@@ -90,3 +90,81 @@ Your session has expired. Please log in again to finish the form that kept every
 ```
 
 **chars:** 109 | **bytes:** 109 | **ASCII:** yes | **halal:** yes (no forbidden topics, no religion mockery, pain from lost form work only).
+
+Round 1 rank 567/4065. That line restates the notice, then explains the missing field. "kept every field but" shows the punch early. It is a stock form gag.
+
+## Reviewer pass 1
+
+New drafts. Each is the expired-session notice. Punch on the last words. One concrete loss. At most 160 characters.
+
+1. Your session has expired. Sign in. The cursor never left "because", which is now the whole document.
+2. Your session has expired. Sign in. The group chat still shows you typing in a box that is empty.
+3. Your session has expired. Sign in. The thread and the timestamp stayed. The paragraph between them is a login box.
+4. Your session has expired. Sign in. The form you finished through page six is showing page one.
+5. Your session has expired. Sign in. Everything after "I'm sorry, I" is something you will have to mean twice.
+6. Your session has expired. Sign in. The slide title still says "What we decided". The bullets are a login form.
+7. This session has expired. Sign in. Those three dots are still on their screen.
+8. Your session has expired. Sign in. The employer already shows "application viewed". You still have the blank.
+9. Your session has expired. Sign in. The pin is back on the apartment you already moved out of.
+10. Your session has expired. Sign in. The resume PDF is attached. The cover letter under it is empty.
+11. Your session has expired. Sign in. The comment reaches "the real problem is" and then this notice.
+12. Your session has expired. Sign in. The headers stayed bold. The column you filled after midnight is zeros.
+13. Your session has expired. Sign in. The hold music continues where the claim number used to be.
+14. Your session has expired. Sign in. The file is named final_v3. The text is the draft you threw out.
+15. Your session has expired. Sign in. The gift is in the bag. The line for who it is for is blank.
+16. Your session has expired. Sign in. The exam clock is still running on a question this page will not show.
+17. Your session has expired. Sign in. The subject is "Sorry this took so long". The sorry itself never saved.
+18. Your session has expired. Sign in. The listing photos stayed. The price is the one you had crossed out.
+19. Your session has expired. Sign in. The voice memo stops on the breath before the answer.
+20. Your session has expired. Sign in. Page two is blank in the boxes that were full a minute ago.
+21. Your session has expired. Sign in. The outbox kept your subject. The body of the message is this notice.
+22. Your session has expired. Sign in. The clinic kept Thursday. The symptom list is empty again.
+23. Your session has expired. Sign in. You are back at "Dear". The rest of the letter is still unsent.
+24. Your session has expired. Sign in. The route stayed on the map. The note to the driver is last month's.
+
+| # | chars | bytes | C1 | C2 | C3 | C4 | C5 | Punch lands on | Sting |
+|---|------:|------:|----|----|----|----|----|----------------|-------|
+| 3 | 114 | 114 | 5 | 5 | 5 | 4 | 5 | "a login box" | the paragraph between a kept thread and timestamp |
+| 5 | 108 | 108 | 5 | 4 | 5 | 3 | 5 | "mean twice" | the apology after "I'm sorry, I" |
+| 4 | 94 | 94 | 5 | 5 | 3 | 5 | 5 | "page one" | a form finished through page six |
+| 1 | 100 | 100 | 5 | 3 | 5 | 4 | 4 | "whole document" | a document shrunk to "because" |
+| 8 | 109 | 109 | 5 | 3 | 4 | 4 | 5 | "the blank" | a job form the employer already saw as opened |
+| 12 | 106 | 106 | 5 | 3 | 4 | 4 | 5 | "is zeros" | the column filled after midnight |
+| 21 | 104 | 104 | 5 | 4 | 4 | 4 | 4 | "this notice" | the body of an unsent email |
+| 7 | 78 | 78 | 4 | 4 | 4 | 5 | 3 | "their screen" | a typing indicator still showing for someone else |
+
+### Pairwise (best 8, then against the round-1 line)
+
+| A | B | First real gap | Winner | Why |
+|---|---|---|---|---|
+| 3 | 5 | C2, then C4 | **3** | "I'm sorry, I" already sounds wounded, and "mean twice" explains the pain. 3 sounds like the data was kept, then the last words replace the paragraph. |
+| 3 | 4 | C3 | **3** | Both hide the punch. "Showing page one" is the usual lost-progress gag. A paragraph turned into a login box is not. |
+| 3 | 1 | C2 | **3** | "never left because" already says the document shrank. "login box" is not implied by "the timestamp stayed". |
+| 3 | 8 | C2 | **3** | "application viewed" versus "the blank" is a contrast you see coming. |
+| 3 | 12 | C2 | **3** | "headers stayed" makes "zeros" the expected other half. |
+| 3 | 21 | C2 | **3** | "The body of the message is" points at the punch. 3 does not name the body until the last clause. |
+| 3 | 7 | C1 | **3** | Three dots need a chat habit to land. 3 is a login notice on first read, and it still stings. |
+| 4 | 5 | C4 | **4** | Page one is shorter and does not gloss the joke. It still loses to 3 on C3. |
+| 3 | round-1 line | C2 | **3** | Round 1 says "kept every field but" before the punch, then explains the missing field. 3 does not. |
+
+A stranger winces at 3: the thread looked saved, and the writing is a login box. 4 winces faster, and it is the gag we already lost with.
+
+### Hill-climb (one change, pairwise against the current best)
+
+Start: line 3.
+
+| id | hypothesis | change | verdict | keep? |
+|----|------------|--------|---------|-------|
+| R1 | A count stings harder than the word "paragraph" | "The paragraph between them" to "The 400 words between them" | C2 same (punch still "a login box"). C5 moves more than C4 costs. The number is the lost page. | **keep** |
+| R2 | A named text stings harder than a count | "400 words" to "apology" | Narrower than anyone who lost a draft. "apology" also hints the emotion before the last words. | **revert** |
+| R3 | Shorter last word | "a login box" to "gone" | Drops the picture. "gone" is a stock loss word. | **revert** |
+| R4 | Cut the reassurance for economy | drop "The thread and the timestamp stayed." and say "The 400 words between the thread and the timestamp are a login box." | The false save is the setup. Without it the punch is easier to see. | **revert** |
+| R5 | More specific object | add "of the reply" | Extra words, same picture. | **revert** |
+
+## Final choice after reviewer pass 1
+
+```
+Your session has expired. Sign in. The thread and the timestamp stayed. The 400 words between them are a login box.
+```
+
+**chars:** 115 | **bytes:** 115 | **ASCII:** yes | **halal:** yes. No gambling, betting, price calls, trading, alcohol, pork, astrology, vulgarity, or religion.
