@@ -165,3 +165,7 @@ One change at a time. Keep only a win. Otherwise revert.
 13. Swap the whole line for U. Sharper last word, easier to misread, less clearly this notice. F wins the pair. Revert.
 14. Swap the whole line for E. E's quote is wittier and its second sentence explains the snap. F's laugh is the last words. F wins the pair. Revert.
 15. Last word "here" versus "there." "Are you still here?" is something a person in the room says. "Are you still there?" is the sentence the timeout actually uses, so the recognition and the notice arrive together. "there" wins. The file edit keeps every earlier word and revises that last word.
+
+## After the kit check
+
+Two partial edits, each kept. "Asked" told you a question was coming, so the punch was early; "answered" only says the page replied to "I'm fine," and the timeout stays the last words. "On" was the labor; "for" is the price of those two words, which is the sting. Final line: Forty minutes for "I'm fine." The page answered, "Are you still there?"

@@ -8,5 +8,5 @@ if (!outDir) {
 
 writeFileSync(
   join(outDir, "entry.txt"),
-  "Forty minutes on \"I'm fine.\" The page asked, \"Are you still there?\"",
+  "Forty minutes for \"I'm fine.\" The page answered, \"Are you still there?\"",
 );
